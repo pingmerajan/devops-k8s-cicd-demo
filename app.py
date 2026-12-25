@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    version = os.getenv("APP_VERSION", "v1")
+    version = os.getenv("APP_VERSION", "v2")
     title = os.getenv("APP_TITLE", "DevOps K8s CI/CD Demo")
     return f"""
     <html>
